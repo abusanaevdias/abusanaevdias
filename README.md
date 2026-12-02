@@ -37,21 +37,5 @@ The three Python projects below are **independently runnable local demos** with 
 
 [**Product systems library · 20 annotated references**](./PROJECT_LIBRARY.md) — learning, search, creative tools, careers, finance and customer operations.
 
-<details>
-<summary><strong>Engineering library · 15 attributed study forks</strong></summary>
-
-These forks retain upstream authorship, history, and licenses. My additions are engineering notes covering use cases, architecture, trade-offs, and proposed verification. Source reviews do not imply accepted upstream contributions or execution of every upstream test suite.
-
-| Area | Study forks |
-| :--- | :--- |
-| Application foundations | [Full Stack FastAPI Template](https://github.com/abusanaevdias/full-stack-fastapi-template), [React](https://github.com/abusanaevdias/react) |
-| Agent workflows | [Pydantic AI](https://github.com/abusanaevdias/pydantic-ai), [LangGraph](https://github.com/abusanaevdias/langgraph) |
-| Documents and retrieval | [LlamaIndex](https://github.com/abusanaevdias/llama_index), [Qdrant](https://github.com/abusanaevdias/qdrant), [pgvector](https://github.com/abusanaevdias/pgvector) |
-| Evaluation and ML | [Promptfoo](https://github.com/abusanaevdias/promptfoo), [scikit-learn](https://github.com/abusanaevdias/scikit-learn) |
-| Models and demonstrations | [Transformers](https://github.com/abusanaevdias/transformers), [Ollama](https://github.com/abusanaevdias/ollama), [Streamlit](https://github.com/abusanaevdias/streamlit), [Gradio](https://github.com/abusanaevdias/gradio) |
-| Engineering practice | [System Design Primer](https://github.com/abusanaevdias/system-design-primer), [Ruff](https://github.com/abusanaevdias/ruff) |
-
-</details>
-
 [Build log](./BUILDLOG.md) · [Asset notices](./ASSET-NOTICES.md)
 
