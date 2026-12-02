@@ -1,4 +1,4 @@
-<img src="./profile-hero.png" alt="abusanaevdias — Product &amp; AI engineering. Interfaces, services, evaluation." width="100%" />
+<img src="./profile-hero.png" alt="DIAS ABUSANAEV, AI engineer: the name split by an ASCII-art cat on violet" width="100%" />
 
 I build TypeScript interfaces and Python services, with a focus on retrieval evaluation and reliable application workflows.
 
