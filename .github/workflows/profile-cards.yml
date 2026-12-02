@@ -1,4 +1,4 @@
-# Daily: contribution snake (Platane/snk) -> branch `output`, summary cards (vn7n24fzkq) -> profile-summary-card-output/
+# Daily: contribution snake (Platane/snk) -> branch `output`, summary cards (vn7n24fzkq) -> branch `cards`
 name: profile cards
 on:
   schedule: [{ cron: "0 0 * * *" }]
@@ -31,3 +31,4 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           TIME_ZONE: Asia/Almaty
+          BRANCH_NAME: cards
