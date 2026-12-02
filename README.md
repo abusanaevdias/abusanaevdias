@@ -33,6 +33,18 @@ The three Python projects below are **independently runnable local demos** with 
   </tr>
 </table>
 
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abusanaevdias/abusanaevdias/cards/profile-summary-card-output/github_dark/0-profile-details.svg" />
+  <img src="https://raw.githubusercontent.com/abusanaevdias/abusanaevdias/cards/profile-summary-card-output/github/0-profile-details.svg" alt="Contributions in the last year" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abusanaevdias/abusanaevdias/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/abusanaevdias/abusanaevdias/output/github-snake.svg" alt="Contribution graph eaten by a snake" width="100%" />
+</picture>
+
 **Engineering focus:** clear interfaces, explicit state, reproducible tests, and documented trade-offs. Local checks and implementation evidence are recorded in the [build log](./BUILDLOG.md).
 
 [**Product systems library · 20 annotated references**](./PROJECT_LIBRARY.md) — learning, search, creative tools, careers, finance and customer operations.
